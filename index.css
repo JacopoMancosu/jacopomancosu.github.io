@@ -6,3 +6,9 @@ body{
 div{
     padding: 20px;
 }
+.competence-list{
+    background-color: grey;
+}
+.skill{
+    background-color: blue;
+}
