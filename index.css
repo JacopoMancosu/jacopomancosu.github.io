@@ -19,6 +19,12 @@ div.skill{
     background-color: blue;
     flex: 1;
 }
+
+h1 {
+    font-size: 2rem;
+    font-size: clamp(1rem, 0.4886rem + 2.2727vw, 2.25rem);
+}
 dd{
-    clamp (1rem, 0.4886rem + 2.2727vw, 2.25rem);
+    font-size: 2rem;
+    font-size: clamp(1rem, 0.4886rem + 2.2727vw, 2.25rem);
 }
