@@ -6,9 +6,15 @@ body{
 div{
     padding: 20px;
 }
-div.competence-list{
+.competence-list{
     background-color: grey;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 10px;
+    justify-content: center;
+    flex-direction: column;
 }
-div.skill{
+.skill{
     background-color: blue;
+    flex: 1;
 }
