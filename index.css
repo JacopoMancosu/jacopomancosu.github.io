@@ -19,3 +19,6 @@ div.skill{
     background-color: blue;
     flex: 1;
 }
+dd{
+    clamp (16px, calc(10.182px + 1.818vw), 32px);
+}
