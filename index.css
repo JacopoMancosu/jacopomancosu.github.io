@@ -20,5 +20,5 @@ div.skill{
     flex: 1;
 }
 dd{
-    clamp (16px, calc(10.182px + 1.818vw), 32px);
+    clamp (1rem, 0.4886rem + 2.2727vw, 2.25rem);
 }
