@@ -6,7 +6,7 @@ body{
 div{
     padding: 20px;
 }
-.competence-list{
+div.competence-list{
     background-color: grey;
     display: flex;
     flex-wrap: wrap;
@@ -14,7 +14,7 @@ div{
     justify-content: center;
     flex-direction: column;
 }
-.skill{
+div.skill{
     background-color: blue;
     flex: 1;
 }
