@@ -1,6 +1,7 @@
 @font-face {
   font-family: Trueno; /* set name */
-  src: local(Trueno); /* url of the font */
+  src: local(Trueno),
+       url(https://github.com/JacopoMancosu/jacopomancosu.github.io/tree/main/trueno); /* url of the font */
 }
 body{
     background-color: rgb(0, 0, 0);
