@@ -7,6 +7,12 @@ body{
 div{
     padding: 20px;
 }
+div.header-menu{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-evenly;
+}
+
 div.competence-list{
     background-color: #2E4AD1;
     display: flex;
@@ -16,7 +22,8 @@ div.competence-list{
     flex-direction: column;
 }
 div.skill{
-    background-color: #8CEAEF;
+    background-color: #8CEAEF70;
+    border-radius: 30px 15px ;
     flex: 1;
 }
 
