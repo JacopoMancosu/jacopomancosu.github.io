@@ -36,8 +36,8 @@ dd{
     font-size: clamp(1rem, 0.4886rem + 2.2727vw, 2.25rem);
 }
 a:link{
-    text-decoration: none;
+    text-decoration-line: none;
 }
 a:hover{
-    text-decoration: underline;
+    text-decoration-line: underline;
 }
